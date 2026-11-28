@@ -1,0 +1,17 @@
+# Week 1 – Account setup
+
+**What I built:**
+- Created a personal AWS account on the Free plan
+- Enabled MFA on the root user, then stopped using root
+- Created a daily admin user in IAM Identity Center
+- Set budget alerts at $5 and $20
+
+**Why it matters (work parallel):**
+- Root account = Domain Admin / built-in Administrator. Lock it down and don't use it daily.
+- IAM Identity Center users and groups ≈ AD users and security groups.
+- Budget alerts = monitoring and alerting, but for cost.
+
+**What confused me:**
+- 
+
+**Cleanup done:** N/A (no resources running)
